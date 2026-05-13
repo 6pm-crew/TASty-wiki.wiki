@@ -1,1 +1,2 @@
-updates context
+핵심 기능 추가 PR 시에 템플릿을 통해 작성해주세요.
+
