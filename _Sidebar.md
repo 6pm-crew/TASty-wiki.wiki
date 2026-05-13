@@ -1,4 +1,4 @@
-[[Home]]
+### [[Home]]
 
-Updates
+### Updates
 * [[Update Template]]
