@@ -9,4 +9,4 @@
 
 ## Updates
 * [[Index|Updates]]
-* [[Update Template]]
+* [[20260507_CMSIS]]
