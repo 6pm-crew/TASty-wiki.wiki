@@ -1,10 +1,9 @@
 <PR links>
 
 # Overview
-- <write changes briefly>
+<Pull Request의 변경 내역>
 
-
-# Context
-<결과가 나오기 까지의 과정>
+# Background
+<결과가 나오게 된 배경>
 
 
