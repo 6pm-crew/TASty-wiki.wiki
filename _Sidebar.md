@@ -11,3 +11,4 @@
 ## Updates
 * [[Index|Updates]]
 * [[20260507_CMSIS]]
+* [[20260510_HAL]]
