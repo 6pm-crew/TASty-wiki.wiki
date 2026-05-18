@@ -10,5 +10,6 @@
 
 ## Updates
 * [[Index|Updates]]
-* [[20260507_CMSIS]]
+* [[20260513_FreeRTOS]]
 * [[20260510_HAL]]
+* [[20260507_CMSIS]]
