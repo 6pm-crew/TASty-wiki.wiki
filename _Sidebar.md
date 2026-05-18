@@ -1,7 +1,8 @@
 ## Home
 * [[Home]]
 
-## [[Features]]
+## Features
+* [[Index|Features]]
 
 ## References
 * [[Index|References]]
